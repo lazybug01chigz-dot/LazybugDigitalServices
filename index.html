@@ -6,115 +6,13 @@
     <meta name="viewport"
         content="width=device-width,initial-scale=1,0" />
     <style>
-    @media screen and (max-width: 600px) {
-
-    body {
-        width: 100%;
-        margin: 0;
-        padding: 0;
-        overflow-x: hidden;
     }
-
-    header {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 20px 10px;
-    }
-
-    header h1 {
-        font-size: 24px;
-        margin: 10px 0;
-    }
-
-    header p {
-        font-size: 13px;
-    }
-
-    .logo {
-        width: 130px;
-        max-width: 80%;
-        height: auto;
-    }
-
-    nav {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 8px 5px;
-        text-align: center;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px 4px;
-        font-size: 13px;
-    }
-
-    .hero {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 50px 15px;
-    }
-
-    .hero h2 {
-        font-size: 30px;
-        line-height: 1.2;
-    }
-
-    .hero p {
-        font-size: 15px;
-        line-height: 1.5;
-    }
-
-    .section {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 40px 15px;
-    }
-
-    .service-card,
-    .portfolio-card,
-    .contact-card,
-    .value {
-        width: 100%;
-        max-width: 360px;
-        box-sizing: border-box;
-        margin: 10px auto;
-    }
-
-    .button {
-        max-width: 90%;
-        box-sizing: border-box;
-        margin: 5px;
-    }
-
-    .form-box {
-        width: 100%;
-        max-width: 500px;
-        box-sizing: border-box;
-        margin: auto;
-        padding: 20px;
-    }
-
-    input,
-    textarea,
-    select {
-        width: 100%;
-        max-width: 100%;
-        box-sizing: border-box;
-    }
-
-    footer {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 30px 15px;
-    }
-}
-
 }
 
         header {
-            background-color: #111111;
-            padding: 20px;
+            background-color: #111111 !
+                 important;
+            padding: 20px ;
             text-align: center;
         }
 
@@ -122,9 +20,13 @@
             color: #F5A623;
             margin: 0;
             font-size: 32px;
+            text-align :center ;
+            width :100%;
         }
 
         header p {
+            font-size :13px;
+            margin:8px 0 0 0;
             color: #ffffff;
             margin: 8px 0 0 0;
         }
@@ -132,14 +34,17 @@
         nav {
             background-color: #222222;
             text-align: center;
-            padding: 15px;
+            padding: 8px 4xp;
         }
 
         nav a {
+            display :inline-block ;
             color: #F5A623;
             text-decoration: none;
-            margin: 0 12px;
+            margin: 2px;
             font-weight: bold;
+            padding :9px 8px;
+            font-size :14px;
         }
 
         .hero {
@@ -216,11 +121,36 @@
             color: #F5A623;
         }
         .logo {
-            height: 175px;
-            width: 180px;
+            height: auto ;
+            width: 140px;
+            display :block ;
+            margin :0 auto 10px auto ;
         }
-       
-
+   /*FINAL HEADER FIX */
+        header {
+            background-color: #111111 !important;
+            color: #ffffff;
+            text-align: center;
+            box-sizing: border-box;
+        }
+            header h1 {
+                background: transparent !important;
+                color: #F5A623 !important;
+                text-align: center;
+                width: 100%;
+                margin: 0;
+            }
+            header p {
+                background: transparent !important;
+                color: #ffffff !important;
+                text-align: center;
+            }
+        .logo {
+            display: block;
+            width: 140px;
+            height: auto;
+            margin: 0 auto 10px auto;
+        }
     </style>
 </head>
 
